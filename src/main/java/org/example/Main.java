@@ -1,7 +1,12 @@
 package org.example;
 
-public class Main {
-    public static void main(String[] args) {
+import org.example.config.DatabaseSetup;
+import org.example.util.ConnectionFactory;
 
+import java.sql.SQLException;
+
+public class Main {
+    public static void main(String[] args) throws SQLException {
+        DatabaseSetup.initializeDataBase();
     }
 }
